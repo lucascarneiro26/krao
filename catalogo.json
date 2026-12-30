@@ -11,31 +11,31 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.2.0",
+      "versao": "0.3.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.2.0.json",
-      "tamanho": 417071154,
+      "manifesto": "jogos/zenite/0.3.0.json",
+      "tamanho": 443600398,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
         {
           "tipo": "Atualização",
-          "titulo": "A mira agora é sua",
+          "titulo": "Equipamentos e árvore de skills",
           "data": "30/12",
-          "texto": "Golpes e skills de frente saem para onde a mira do centro da tela aponta. Ela fica vermelha quando o inimigo está ao alcance."
+          "texto": "São 11 espaços para vestir e fortificar até +5. Abra o diário com TAB, a árvore com K e evolua até o nível 20."
         },
         {
           "tipo": "Atualização",
-          "titulo": "Tela de entrada nova",
+          "titulo": "A vila dos Lanterneiros",
           "data": "30/12",
-          "texto": "Crie sua conta no Registro da Torre. Nesta Beta, ela fica guardada só no seu computador."
+          "texto": "Aceite missões, crie peças na forja do Mestre Cinzel e desperte sua arma. O jogo agora também tem som."
         },
         {
           "tipo": "Atualização",
-          "titulo": "Os bosses do primeiro andar",
+          "titulo": "Bosses mais fortes",
           "data": "30/12",
-          "texto": "O Cavaleiro Oco espera nas Ruínas. Atrás do portão da arena está o Espantalho-Rei."
+          "texto": "Encha a barra de quebra para causar mais dano. O Espantalho-Rei pede nível alto e o conjunto fortificado."
         }
       ]
     }
