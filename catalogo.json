@@ -11,25 +11,31 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.1.0",
+      "versao": "0.2.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.1.0.json",
-      "tamanho": 404790702,
+      "manifesto": "jogos/zenite/0.2.0.json",
+      "tamanho": 417071154,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
         {
           "tipo": "Atualização",
-          "titulo": "Os bosses do primeiro andar",
+          "titulo": "A mira agora é sua",
           "data": "30/12",
-          "texto": "O Cavaleiro Oco espera nas Ruínas. Atrás do portão da arena está o Espantalho-Rei."
+          "texto": "Golpes e skills de frente saem para onde a mira do centro da tela aponta. Ela fica vermelha quando o inimigo está ao alcance."
         },
         {
           "tipo": "Atualização",
-          "titulo": "Skills com novos efeitos",
+          "titulo": "Tela de entrada nova",
           "data": "30/12",
-          "texto": "As 15 skills da foice, da espada com escudo e do cajado ganharam partículas e impactos novos."
+          "texto": "Crie sua conta no Registro da Torre. Nesta Beta, ela fica guardada só no seu computador."
+        },
+        {
+          "tipo": "Atualização",
+          "titulo": "Os bosses do primeiro andar",
+          "data": "30/12",
+          "texto": "O Cavaleiro Oco espera nas Ruínas. Atrás do portão da arena está o Espantalho-Rei."
         }
       ]
     }
