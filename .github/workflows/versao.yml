@@ -1,0 +1,30 @@
+name: Montar a versão
+on:
+  push:
+    branches: ['envio/**']
+permissions:
+  contents: write
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RAMO: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar, conferir e publicar
+        run: |
+          V="${RAMO#envio/}"
+          case "$V" in *[!a-zA-Z0-9.-]*) exit 1;; esac
+          if ls partes/* >/dev/null 2>&1; then
+            cat partes/* > "$V.pacote"
+            echo "$(cat pacote.sha256)  $V.pacote" | sha256sum -c -
+            gh release view "$V" >/dev/null 2>&1 || gh release create "$V" --target main --latest=false --title "$V" --notes "Arquivos do jogo. Baixe pelo launcher da Krao."
+            gh release upload "$V" "$V.pacote" --clobber
+          fi
+          if [ -f KraoLauncher.exe ]; then
+            gh release view launcher >/dev/null 2>&1 || gh release create launcher --target main --latest --title "Krao Launcher" --notes "Baixe o KraoLauncher.exe, abra e instale os jogos da Krao por ele."
+            gh release upload launcher KraoLauncher.exe --clobber
+          fi
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$RAMO"
