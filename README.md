@@ -1,5 +1,3 @@
 # Krao
 
-Jogos da Krao para Windows.
-
-[Baixar o launcher](https://github.com/lucascarneiro26/krao/releases/download/launcher/KraoLauncher.exe)
+Jogos da Krao para Windows. Baixe o launcher em [krao.com.br](https://www.krao.com.br).

@@ -1,0 +1,37 @@
+{
+  "launcher": {
+    "versao": "1.0.0",
+    "arquivo": "launcher/bc13611ac29ea6237350598b344ab65be1fd30af486eacec4b83719ac78d8b0b",
+    "sha256": "bc13611ac29ea6237350598b344ab65be1fd30af486eacec4b83719ac78d8b0b",
+    "tamanho": 188416
+  },
+  "pacotes": "https://raw.githubusercontent.com/lucascarneiro26/krao/{0}/{0}.pacote",
+  "jogos": [
+    {
+      "id": "zenite",
+      "nome": "ZÊNITE",
+      "subtitulo": "O Farol das Mil Lâminas",
+      "versao": "0.1.0",
+      "situacao": "Beta",
+      "exe": "ZENITE.exe",
+      "manifesto": "jogos/zenite/0.1.0.json",
+      "tamanho": 404790702,
+      "fundo": "jogos/zenite/fundo.jpg",
+      "icone": "jogos/zenite/icone.png",
+      "noticias": [
+        {
+          "tipo": "Atualização",
+          "titulo": "Os bosses do primeiro andar",
+          "data": "30/12",
+          "texto": "O Cavaleiro Oco espera nas Ruínas. Atrás do portão da arena está o Espantalho-Rei."
+        },
+        {
+          "tipo": "Atualização",
+          "titulo": "Skills com novos efeitos",
+          "data": "30/12",
+          "texto": "As 15 skills da foice, da espada com escudo e do cajado ganharam partículas e impactos novos."
+        }
+      ]
+    }
+  ]
+}
