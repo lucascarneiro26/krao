@@ -11,31 +11,31 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.3.0",
+      "versao": "0.4.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.3.0.json",
-      "tamanho": 443600398,
+      "manifesto": "jogos/zenite/0.4.0.json",
+      "tamanho": 675214298,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
         {
           "tipo": "Atualização",
-          "titulo": "Equipamentos e árvore de skills",
+          "titulo": "Quatro biomas e o dobro do mapa",
           "data": "30/12",
-          "texto": "São 11 espaços para vestir e fortificar até +5. Abra o diário com TAB, a árvore com K e evolua até o nível 20."
+          "texto": "Cada bioma tem um boss numa arena no centro, monstros próprios e materiais para criar peças."
         },
         {
           "tipo": "Atualização",
-          "titulo": "A vila dos Lanterneiros",
+          "titulo": "Mãe Gelume e Espinhaço Ancião",
           "data": "30/12",
-          "texto": "Aceite missões, crie peças na forja do Mestre Cinzel e desperte sua arma. O jogo agora também tem som."
+          "texto": "Dois bosses novos, cada um com sete golpes, música própria e uma missão na vila."
         },
         {
           "tipo": "Atualização",
-          "titulo": "Bosses mais fortes",
+          "titulo": "Um conjunto para cada estilo",
           "data": "30/12",
-          "texto": "Encha a barra de quebra para causar mais dano. O Espantalho-Rei pede nível alto e o conjunto fortificado."
+          "texto": "Oco para resistir, Ancestral para causar dano e Maré para curar. Vista 4 ou 8 peças e ganhe bônus."
         }
       ]
     }
