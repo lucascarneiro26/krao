@@ -11,14 +11,20 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.8.0",
+      "versao": "0.8.1",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.8.0.json",
-      "tamanho": 730990042,
+      "manifesto": "jogos/zenite/0.8.1.json",
+      "tamanho": 731020114,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
+        {
+          "tipo": "Correção",
+          "titulo": "Câmera nos lagos",
+          "data": "31/12",
+          "texto": "A câmera não afunda mais na água, e flores, galhos e folhas somem quando ficam na frente do seu personagem."
+        },
         {
           "tipo": "Atualização",
           "titulo": "A nova Porto Candeia",
@@ -30,12 +36,6 @@
           "titulo": "Combate mais solto",
           "data": "31/12",
           "texto": "Os golpes das três armas emendam um no outro, dá para cortar o ataque com esquiva, defesa ou skill, e a mira virou um pontinho."
-        },
-        {
-          "tipo": "Atualização",
-          "titulo": "Baús escondidos",
-          "data": "31/12",
-          "texto": "São 50 baús fora das estradas, dez por região. Siga o brilho e o sininho, e vença os guardiões para abrir os especiais."
         }
       ]
     }
