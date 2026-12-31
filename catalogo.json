@@ -11,14 +11,20 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.6.0",
+      "versao": "0.7.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.6.0.json",
-      "tamanho": 683871206,
+      "manifesto": "jogos/zenite/0.7.0.json",
+      "tamanho": 695556430,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
+        {
+          "tipo": "Atualização",
+          "titulo": "Baús escondidos",
+          "data": "31/12",
+          "texto": "São 50 baús fora das estradas, dez por região. Siga o brilho e o sininho, e vença os guardiões para abrir os especiais."
+        },
         {
           "tipo": "Atualização",
           "titulo": "Missões do dia",
@@ -30,12 +36,6 @@
           "titulo": "Alumbre, a primeira montaria",
           "data": "31/12",
           "texto": "Siga as pegadas de luz que a Luzinha viu, ganhe a confiança do cervo e aperte F para galopar pelo mapa."
-        },
-        {
-          "tipo": "Atualização",
-          "titulo": "Quatro biomas e o dobro do mapa",
-          "data": "30/12",
-          "texto": "Cada bioma tem um boss numa arena no centro, monstros próprios e materiais para criar peças."
         }
       ]
     }
