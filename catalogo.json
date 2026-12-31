@@ -11,14 +11,20 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.8.1",
+      "versao": "0.9.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.8.1.json",
-      "tamanho": 731020114,
+      "manifesto": "jogos/zenite/0.9.0.json",
+      "tamanho": 801861410,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
+        {
+          "tipo": "Atualização",
+          "titulo": "Gente nova na vila",
+          "data": "31/12",
+          "texto": "Vovô Brasa, Mestre Cinzel, Tico Pavio e Luzinha ganharam corpo, rosto e jeito próprio. O ferreiro martela de verdade e a Luzinha corre em volta da fonte."
+        },
         {
           "tipo": "Correção",
           "titulo": "Câmera nos lagos",
@@ -30,12 +36,6 @@
           "titulo": "A nova Porto Candeia",
           "data": "31/12",
           "texto": "A vila foi refeita e cresceu: farol na praça, casas novas, três portões e muros que nenhum monstro atravessa."
-        },
-        {
-          "tipo": "Atualização",
-          "titulo": "Combate mais solto",
-          "data": "31/12",
-          "texto": "Os golpes das três armas emendam um no outro, dá para cortar o ataque com esquiva, defesa ou skill, e a mira virou um pontinho."
         }
       ]
     }
