@@ -11,14 +11,20 @@
       "id": "zenite",
       "nome": "ZÊNITE",
       "subtitulo": "O Farol das Mil Lâminas",
-      "versao": "0.5.0",
+      "versao": "0.6.0",
       "situacao": "Beta",
       "exe": "ZENITE.exe",
-      "manifesto": "jogos/zenite/0.5.0.json",
-      "tamanho": 682805978,
+      "manifesto": "jogos/zenite/0.6.0.json",
+      "tamanho": 683871206,
       "fundo": "jogos/zenite/fundo.jpg",
       "icone": "jogos/zenite/icone.png",
       "noticias": [
+        {
+          "tipo": "Atualização",
+          "titulo": "Missões do dia",
+          "data": "31/12",
+          "texto": "Vença o Cavaleiro Oco e abra o quadro da praça: três missões novas por dia nos biomas e um prêmio extra para quem fizer todas."
+        },
         {
           "tipo": "Atualização",
           "titulo": "Alumbre, a primeira montaria",
@@ -30,12 +36,6 @@
           "titulo": "Quatro biomas e o dobro do mapa",
           "data": "30/12",
           "texto": "Cada bioma tem um boss numa arena no centro, monstros próprios e materiais para criar peças."
-        },
-        {
-          "tipo": "Atualização",
-          "titulo": "Mãe Gelume e Espinhaço Ancião",
-          "data": "30/12",
-          "texto": "Dois bosses novos, cada um com sete golpes, música própria e uma missão na vila."
         }
       ]
     }
